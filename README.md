@@ -6,7 +6,8 @@ My study notes on Yale's open course PSYC 110, *Introduction to Psychology* (Pro
 | Lecture | Topic | Notes |
 |---|---|---|
 | 1 | Introduction | [PDF](Psychology_Lecture1_Visual_Notes.pdf) |
+| 2 | Foundations: This Is Your Brain | [PDF](lecture2_foundations_this_is_your_brain.pdf) |
 
-The notes include mind maps, diagrams, short Bangla explanations and practice questions. Boxes marked EXTRA are added explanation, not lecture content.
+The notes include mind maps, diagrams, short Bangla explanations and practice questions. Added explanation is marked separately from lecture content (for example, EXTRA boxes in Lecture 1).
 
 **Source:** Open Yale Courses. Course material there is generally shared under CC BY-NC-SA 3.0, and these non-commercial notes are shared under the same terms.
